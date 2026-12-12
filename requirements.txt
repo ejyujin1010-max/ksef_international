@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+xgboost
+torch
+nbformat
+nbclient
+ipykernel
+jupyterlab

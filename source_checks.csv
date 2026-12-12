@@ -1,0 +1,9 @@
+﻿Item,Paper-reported value,Actual CSV,Match
+Station-month records,2301,2301,True
+Stations,23,23,True
+Distinct months with records,107,107,True
+Records missing DO,0,0,True
+Records missing BOD,0,0,True
+Records missing pH,0,0,True
+Records missing air temperature,105,105,True
+Records in 2020-05,0,0,True

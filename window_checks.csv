@@ -1,0 +1,5 @@
+﻿Split,Paper-reported value,Actual windows
+train,1538,1538
+validation,249,249
+test,244,244
+future,23,23

@@ -1,0 +1,99 @@
+{
+  "status": "actual_research_data_reexecution_completed",
+  "data_sha256": "388a521d2153b8f037f29e5822953a3be6acc7194ac399763725b1163139237b",
+  "source_records": 2301,
+  "stations": 23,
+  "windows": {
+    "train": 1538,
+    "validation": 249,
+    "test": 244,
+    "future": 23
+  },
+  "xgboost_rounds_trained": 5000,
+  "xgboost_selected_round": 1914,
+  "cnn_epochs_trained": 1000,
+  "cnn_selected_epoch": 49,
+  "test_metrics": [
+    {
+      "model": "XGBoost",
+      "split": "test_2025",
+      "n": 244,
+      "MAE_mg_L": 0.9260347977036336,
+      "RMSE_mg_L": 1.2279326825514554,
+      "R2": 0.4715211299229088
+    },
+    {
+      "model": "CNN1D",
+      "split": "test_2025",
+      "n": 244,
+      "MAE_mg_L": 1.0045412581809454,
+      "RMSE_mg_L": 1.3452318005391737,
+      "R2": 0.3657320584511437
+    }
+  ],
+  "paper_comparison": [
+    {
+      "model": "XGBoost",
+      "metric": "MAE_mg_L",
+      "paper_rounded": 0.926,
+      "new_execution": 0.9260347977036336,
+      "recovered_original_execution": 0.9260347977036335,
+      "absolute_difference_from_original": 1.1102230246251565e-16,
+      "matches_paper_3_decimals": true
+    },
+    {
+      "model": "XGBoost",
+      "metric": "RMSE_mg_L",
+      "paper_rounded": 1.228,
+      "new_execution": 1.2279326825514554,
+      "recovered_original_execution": 1.2279326825514554,
+      "absolute_difference_from_original": 0.0,
+      "matches_paper_3_decimals": true
+    },
+    {
+      "model": "XGBoost",
+      "metric": "R2",
+      "paper_rounded": 0.472,
+      "new_execution": 0.4715211299229088,
+      "recovered_original_execution": 0.47152112992290884,
+      "absolute_difference_from_original": 5.551115123125783e-17,
+      "matches_paper_3_decimals": true
+    },
+    {
+      "model": "CNN1D",
+      "metric": "MAE_mg_L",
+      "paper_rounded": 1.005,
+      "new_execution": 1.0045412581809454,
+      "recovered_original_execution": 1.0045412581809454,
+      "absolute_difference_from_original": 0.0,
+      "matches_paper_3_decimals": true
+    },
+    {
+      "model": "CNN1D",
+      "metric": "RMSE_mg_L",
+      "paper_rounded": 1.345,
+      "new_execution": 1.3452318005391737,
+      "recovered_original_execution": 1.3452318005391735,
+      "absolute_difference_from_original": 2.220446049250313e-16,
+      "matches_paper_3_decimals": true
+    },
+    {
+      "model": "CNN1D",
+      "metric": "R2",
+      "paper_rounded": 0.366,
+      "new_execution": 0.3657320584511437,
+      "recovered_original_execution": 0.36573205845114376,
+      "absolute_difference_from_original": 5.551115123125783e-17,
+      "matches_paper_3_decimals": true
+    }
+  ],
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "pandas": "3.0.1",
+    "xgboost": "3.4.1",
+    "torch": "2.14.1+cpu"
+  },
+  "original_csv_integrity": "SHA-256 matches both recovered source notebooks",
+  "future_forecast_note": "23 separate next-month forecasts; no observed targets, so excluded from accuracy metrics"
+}
